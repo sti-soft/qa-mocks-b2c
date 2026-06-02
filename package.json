@@ -1,0 +1,17 @@
+{
+  "name": "qa-mocks-b2c-ropc",
+  "version": "1.0.0",
+  "description": "Mock del endpoint ROPC de Azure AD B2C para PoC de migracion a Auth0",
+  "main": "src/server.js",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
